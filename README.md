@@ -2,7 +2,7 @@
 
 Unsupervised Machine Learning pipeline analyzing **1M+ Big Five (IPIP-FFM) personality assessments** to segment professional profiles into actionable clusters for balanced team formation.
 
-> **Academic Context:** Bachelor's Thesis (*Trabajo Fin de Grado*) in Data Science & Artificial Intelligence — **ETSI Informáticos, Universidad Politécnica de Madrid (UPM)** (Grade: **9.8 / 10**). Full Spanish thesis report available in [`https://github.com/Priscogr/team-personality-clustering-ml/blob/main/docs/Report-spanish.pdf`](docs/repor-spanish.pdf).
+> **Academic Context:** Bachelor's Thesis (*Trabajo Fin de Grado*) in Data Science & Artificial Intelligence — **ETSI Informáticos, Universidad Politécnica de Madrid (UPM)** (Grade: **9.8 / 10**). Full Spanish thesis report available in [`docs/Report-spanish.pdf`](docs/Report-spanish.pdf).
 
 ---
 
