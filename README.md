@@ -34,15 +34,6 @@ Team performance depends heavily on how individual traits interact across roles.
 
 ---
 
-## Visual Highlights
-
-| Elbow Method (Inertia) | Silhouette Analysis ($k=5$) | PCA Cluster Projection |
-| :---: | :---: | :---: |
-| ![Elbow Method](images/elbow_method.png) | ![Silhouette k=5](images/silhouette_k5.png) | ![PCA Clusters](images/clusters_pca.png) |
-
-
----
-
 ## Repository Structure
 
 ```text
@@ -51,7 +42,7 @@ Team performance depends heavily on how individual traits interact across roles.
 ├── requirements.txt                            # Python dependencies
 ├── .gitignore                                  # Excludes raw CSV data & checkpoints
 ├── docs/
-│   └── Memoria_Final_TFG.pdf                   # Full thesis manuscript (UPM)
+│   └── Report-spanish.pdf                      # Full thesis manuscript (UPM)
 ├── notebooks/
 │   └── 01_eda_and_personality_clustering.ipynb # EDA, preprocessing, clustering & analysis
 └── data/
