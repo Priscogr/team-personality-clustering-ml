@@ -217,6 +217,10 @@ tempCodeRunnerFile.py
 # Marimo
 marimo/_static/
 marimo/_lsp/
+
+# Datasets
+data/*.csv
+data/*.zip
 __marimo__/
 
 # Streamlit
